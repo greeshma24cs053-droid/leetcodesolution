@@ -21,4 +21,12 @@
 |  |
 | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/greeshma24cs053-droid/leetcodesolution/tree/master/1910-remove-all-occurrences-of-a-substring) |
+## Array
+|  |
+| ------- |
+| [2574-left-and-right-sum-differences](https://github.com/greeshma24cs053-droid/leetcodesolution/tree/master/2574-left-and-right-sum-differences) |
+## Prefix Sum
+|  |
+| ------- |
+| [2574-left-and-right-sum-differences](https://github.com/greeshma24cs053-droid/leetcodesolution/tree/master/2574-left-and-right-sum-differences) |
 <!---LeetCode Topics End-->
